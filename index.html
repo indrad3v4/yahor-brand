@@ -1,320 +1,467 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="index,follow">
-<title>Ягор — барбер в Тбилиси, Сабуртало · стрижка, борода, массаж</title>
-<meta name="description" content="Ягор — барбер в Тбилиси, Сабуртало. Мужские стрижки, борода, массаж головы, тренировки и DJ-сеты. 7 лет в профессии. Запись онлайн.">
-<meta property="og:title" content="Ягор — барбер в Тбилиси">
-<meta property="og:description" content="Стрижка, которой хватает на три недели. Сабуртало, ул. Будапешти 5а.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="img/hero.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ягор — стрижки, массаж, тренировки, DJ · Тбилиси</title>
+<meta name="description" content="Ягор: мужские стрижки, массаж, персональные тренировки и DJ-сеты в Тбилиси.">
+<meta property="og:title" content="Ягор — стрижки · массаж · тренировки · DJ YaHoar">
+<meta property="og:description" content="Один человек — четыре способа почувствовать себя лучше. Тбилиси.">
+<meta property="og:image" content="https://sites.194-67-124-48.sslip.io/yagor/img/face.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0a0a0b; --bg2:#121214; --paper:#ecebe6; --muted:#a5a29b;
-  --lime:#c8ff2e; --line:rgba(236,235,230,.14);
-  --disp:'Unbounded',system-ui,sans-serif; --text:'Manrope',system-ui,-apple-system,sans-serif;
-  --pad:clamp(20px,5vw,72px); --max:1180px;
-}
+:root{--bg:#0a0a0b;--bg2:#121214;--ink:#ecebe6;--muted:#8f8c85;--acid:#c8ff2e;--vio:#8a6bff;--line:rgba(236,235,230,.12);--disp:Unbounded,"Noto Sans Georgian",system-ui,sans-serif;--sans:Manrope,"Noto Sans Georgian",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--paper);font:400 17px/1.6 var(--text);overflow-x:hidden}
-img{display:block;max-width:100%;height:auto}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-h1,h2,h3{font-family:var(--disp);font-weight:600;line-height:1.06;letter-spacing:-.02em}
-h1{font-size:clamp(29px,6.4vw,74px);font-weight:800;line-height:1.12}
-h2{font-size:clamp(24px,4.4vw,44px)}
-h3{font-size:clamp(18px,2.4vw,22px);line-height:1.25}
-p{max-width:62ch}
-.muted{color:var(--muted)}
-.lime{color:var(--lime)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+section[id]{scroll-margin-top:70px}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.tag{font:600 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--acid)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+h2{font-size:clamp(40px,7vw,104px)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;font:700 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;transition:transform .25s,background .25s,color .25s;border:1px solid var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn.acid{background:var(--acid);border-color:var(--acid);color:#0a0a0b}
+.btn.acid:hover{background:#dbff6a}
+.btn.vio{background:var(--vio);border-color:var(--vio);color:#fff}
+.btn .ar{transition:transform .25s}.btn:hover .ar{transform:translateX(4px)}
 
-/* header */
-header{position:sticky;top:0;z-index:60;background:rgba(10,10,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:18px;min-height:64px;padding-block:10px}
-.logo{font-family:var(--disp);font-weight:800;font-size:17px;letter-spacing:.04em;white-space:nowrap}
-.logo span{color:var(--lime)}
-nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-nav::-webkit-scrollbar{display:none}
-nav a{font-size:14px;color:var(--muted);padding:8px 11px;border-radius:999px;white-space:nowrap;transition:.18s}
-nav a:hover,nav a:focus-visible{color:var(--paper);background:rgba(236,235,230,.07)}
-.cta{display:inline-flex;align-items:center;gap:9px;background:var(--lime);color:#0a0a0b;font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;white-space:nowrap;transition:transform .18s,box-shadow .18s}
-.cta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(200,255,46,.22)}
-.bar .cta{margin-left:auto}
-@media(max-width:880px){nav{display:none}.bar .cta{font-size:14px;padding:10px 16px}}
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
+header.solid{background:rgba(10,10,11,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:800 20px/1 var(--disp);letter-spacing:.06em}
+.logo i{font-style:normal;color:var(--acid)}
+.menu{display:flex;gap:30px;font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.menu a{opacity:.75;transition:opacity .2s,color .2s}.menu a:hover{opacity:1;color:var(--acid)}
+header .btn{padding:11px 18px;font-size:11px}
+@media(max-width:900px){.menu{display:none}}
 
 /* hero */
-.hero{padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(40px,7vw,88px)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
-.eyebrow::before{content:"";width:26px;height:1px;background:var(--lime)}
-.hero h1{margin-bottom:22px}
-.hero h1 em{font-style:normal;color:var(--lime)}
-.lead{font-size:clamp(16.5px,2vw,20px);color:#d3d1ca;margin-bottom:30px;max-width:34ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:34px}
-.ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:11px 20px;border-radius:999px;font-size:15px;transition:.18s}
-.ghost:hover{border-color:var(--paper)}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);padding-top:22px}
-.facts b{display:block;font-family:var(--disp);font-size:clamp(18px,2.6vw,26px);font-weight:600;margin-bottom:4px}
-.facts small{font-size:13px;color:var(--muted);letter-spacing:.02em}
-@media(max-width:640px){.facts{grid-template-columns:repeat(2,1fr);gap:16px}}
-.hero-media{position:relative;margin-top:clamp(28px,5vw,52px);border-radius:18px;overflow:hidden;background:var(--bg2)}
-.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
-@media(min-width:821px){.hero-media img{aspect-ratio:16/9}}
-.hero-media figcaption{position:absolute;left:0;bottom:0;right:0;padding:14px 18px;font-size:13px;color:#d9d7d0;background:linear-gradient(transparent,rgba(10,10,11,.9))}
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:end;padding:110px 0 0;overflow:hidden}
+.hero .txt{padding:0 0 70px 28px;position:relative;z-index:2;max-width:760px;justify-self:end;width:100%}
+.hero h1{font-size:clamp(84px,17vw,250px);line-height:.82;margin:22px 0 28px}
+.hero h1 span{display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.roles a{border:1px solid var(--line);border-radius:99px;padding:9px 16px;font:600 13px/1 var(--sans);letter-spacing:.04em;transition:border-color .2s,color .2s}
+.roles a:hover{border-color:var(--acid);color:var(--acid)}
+.hero p{color:var(--muted);font-size:18px;max-width:460px;margin-bottom:34px}
+.hero .ph{position:relative;height:100%;min-height:620px}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:contrast(1.05)}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,rgba(10,10,11,0) 35%),linear-gradient(0deg,var(--bg) 0,rgba(10,10,11,0) 30%)}
+.hero .stamp{position:absolute;right:28px;bottom:34px;z-index:3;font:600 11px/1.6 var(--sans);letter-spacing:.25em;text-transform:uppercase;text-align:right;color:var(--muted)}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:72px}
+  .hero .ph{position:absolute;inset:0;min-height:0}
+  .hero .ph:after{background:linear-gradient(0deg,var(--bg) 8%,rgba(10,10,11,.55) 55%,rgba(10,10,11,.35))}
+  .hero .txt{padding:0 20px 60px;align-self:end}
+  .hero h1{font-size:16.5vw}
+  .hero .stamp{display:none}
+}
 
-/* section */
-section{padding:clamp(44px,7vw,96px) 0;border-top:1px solid var(--line)}
-.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:clamp(26px,4vw,44px)}
-.sec-head p{color:var(--muted);max-width:46ch}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:20px 0;background:var(--bg2)}
+.mq .t{display:inline-flex;animation:mq 30s linear infinite}
+.mq span{font:800 28px/1 var(--disp);text-transform:uppercase;padding:0 26px;letter-spacing:-.01em}
+.mq b{color:var(--acid);font-size:22px;align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* three weeks */
-.weeks{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:820px){.weeks{grid-template-columns:1fr}}
-.week-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(max-width:540px){.week-pair{grid-template-columns:1fr}.week-pair .slot{aspect-ratio:16/9}}
-.frame{border-radius:14px;overflow:hidden;background:#151518;border:1px solid var(--line)}
-.frame img{aspect-ratio:3/4;object-fit:cover;width:100%}
-.frame .cap{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:9px 12px}
-.slot{display:grid;place-items:center;aspect-ratio:3/4;border:1px dashed rgba(236,235,230,.22);border-radius:14px;color:var(--muted);font-size:12px;text-align:center;padding:16px;line-height:1.4}
-.note{margin-top:16px;font-size:14px;color:var(--muted);border-left:2px solid var(--lime);padding-left:14px}
+/* doors */
+.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line)}
+.door{position:relative;aspect-ratio:3/4.4;overflow:hidden;background:#000}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transition:opacity .5s,transform 1s cubic-bezier(.2,.7,.2,1);filter:grayscale(.35)}
+.door:hover img{opacity:.9;transform:scale(1.05);filter:none}
+.door .in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 40%,rgba(0,0,0,.75))}
+.door .n{font:600 12px/1 var(--sans);letter-spacing:.3em;color:var(--acid)}
+.door h3{font-size:clamp(24px,2.4vw,36px)}
+.door small{display:block;color:rgba(236,235,230,.75);font-size:14px;margin-top:10px;max-width:240px}
+.door .go{position:absolute;top:22px;right:22px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(236,235,230,.4);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.door:hover .go{background:var(--acid);border-color:var(--acid);color:#000;transform:rotate(-45deg)}
+@media(max-width:900px){.doors{grid-template-columns:1fr 1fr}.door{aspect-ratio:3/4}.door .in{padding:16px}.door small{display:none}.door .go{width:36px;height:36px;top:14px;right:14px}}
 
-/* familiar */
-.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border-radius:16px;overflow:hidden}
-.pain{background:var(--bg);padding:clamp(20px,3vw,30px)}
-.pain b{display:block;font-family:var(--disp);font-size:15px;margin-bottom:8px}
-.pain p{font-size:15px;color:#b9b7b0;margin:0}
+section.blk{padding:130px 0;border-top:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end;margin-bottom:60px}
+.hd .num{font:800 clamp(60px,9vw,140px)/.8 var(--disp);-webkit-text-stroke:1.5px var(--acid);color:transparent}
+.hd p{color:var(--muted);max-width:520px;font-size:17px;margin-top:20px}
+@media(max-width:900px){section.blk{padding:90px 0}.hd{grid-template-columns:1fr;gap:10px}}
 
-/* method */
-.method{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:16px;overflow:hidden}
-@media(max-width:760px){.method{grid-template-columns:1fr}}
-.step{background:var(--bg);padding:clamp(20px,3vw,32px)}
-.step i{font-family:var(--disp);font-style:normal;color:var(--lime);font-size:13px;letter-spacing:.12em;display:block;margin-bottom:12px}
-.step h3{margin-bottom:10px}
-.step p{font-size:15px;color:#b9b7b0;margin:0}
-.phi{margin-top:22px;padding:26px clamp(20px,3vw,32px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,rgba(200,255,46,.06),transparent 60%)}
-.phi .val{font-family:var(--disp);font-size:clamp(26px,4vw,38px);color:var(--lime);margin-bottom:8px}
-.phi p{font-size:15px;color:#b9b7b0;margin:0}
+/* cuts */
+.cuts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cuts figure{position:relative;overflow:hidden;background:#111;aspect-ratio:4/5}
+.cuts figure.w{grid-column:span 2;aspect-ratio:auto}
+.cuts img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.cuts figure:hover img{transform:scale(1.04)}
+@media(max-width:900px){.cuts{grid-template-columns:1fr 1fr;gap:8px}.cuts figure.w{grid-column:span 2;aspect-ratio:1.2}}
 
-/* works */
-.works{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-@media(max-width:760px){.works{grid-template-columns:repeat(2,1fr)}}
-.works figure{position:relative;border-radius:14px;overflow:hidden;background:var(--bg2)}
-.works img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .5s}
-.works figure:hover img{transform:scale(1.03)}
-.works figcaption{position:absolute;inset:auto 0 0 0;padding:12px 14px;font-size:13px;background:linear-gradient(transparent,rgba(10,10,11,.88))}
+/* price + split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;margin-top:70px}
+.split.rev{direction:rtl}.split.rev>*{direction:ltr}
+.split .pic{position:relative;overflow:hidden;aspect-ratio:4/5}
+.split .pic img{width:100%;height:100%;object-fit:cover}
+.split .pic .cap{position:absolute;left:18px;bottom:18px;font:600 11px/1 var(--sans);letter-spacing:.25em;text-transform:uppercase;background:rgba(0,0,0,.6);padding:10px 12px}
+.lead{font-size:20px;line-height:1.55;margin-bottom:26px}
+.lead em{font-style:normal;color:var(--acid)}
+.pts{list-style:none;margin:0 0 34px;border-top:1px solid var(--line)}
+.pts li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;color:#cfcdc6}
+.pts li:before{content:"✦";color:var(--acid);font-size:12px;padding-top:4px}
+.price{border-top:1px solid var(--ink);margin-bottom:30px}
+.price div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:17px 0;border-bottom:1px solid var(--line)}
+.price b{font-weight:600}
+.price span{font:600 18px/1 var(--disp);white-space:nowrap}
+.price small{display:block;color:var(--muted);font-size:13px}
+.note{font-size:12px;letter-spacing:.06em;color:var(--muted);margin:-16px 0 30px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:36px;margin-top:40px}.split.rev{direction:ltr}}
 
-/* services */
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.svc{border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:12px;transition:.2s}
-.svc:hover{border-color:rgba(200,255,46,.4);transform:translateY(-2px)}
-.svc h3{margin:0}
-.svc .price{font-family:var(--disp);font-size:22px;color:var(--lime);margin-top:auto}
-.svc p{font-size:14.5px;color:#b9b7b0;margin:0}
-.svc .dur{font-size:13px;color:var(--muted)}
+/* DJ */
+.dj{position:relative;padding:140px 0;overflow:hidden;background:radial-gradient(70% 60% at 80% 20%,rgba(138,107,255,.28),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(200,40,60,.18),transparent 70%),#07060a;border-top:1px solid var(--line)}
+.dj .hd .num{-webkit-text-stroke-color:var(--vio)}
+.dj .tag{color:var(--vio)}
+.dj h2 em{font-style:normal;color:var(--vio)}
+.djgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.djpics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.djpics img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:4px}
+.djpics img:nth-child(2){margin-top:60px}
+.eq{display:flex;gap:4px;align-items:end;height:46px;margin:6px 0 30px}
+.eq i{display:block;width:6px;background:var(--vio);border-radius:2px;animation:eq 1.1s ease-in-out infinite alternate}
+@keyframes eq{from{height:10%}to{height:100%}}
+.dj .cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.dj{padding:90px 0}.djgrid{grid-template-columns:1fr;gap:40px}}
 
-/* reviews */
-.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:820px){.rev{grid-template-columns:1fr}}
-.rev .slot{aspect-ratio:4/3;font-size:13px}
+/* about / quote */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.quote{font:800 clamp(30px,4.4vw,62px)/1.02 var(--disp);text-transform:uppercase;letter-spacing:-.02em;margin:22px 0 28px}
+.quote em{font-style:normal;color:var(--acid)}
+.about p{color:var(--muted);font-size:17px;max-width:520px}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:36px}}
 
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:820px){.contact{grid-template-columns:1fr}}
-.addr{font-family:var(--disp);font-size:clamp(20px,3vw,28px);line-height:1.3;margin-bottom:14px}
-.contact dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px;margin:22px 0 28px}
-.contact dt{color:var(--muted)}
-.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
-.map iframe{display:block;width:100%;height:clamp(260px,38vw,380px);border:0;filter:grayscale(.4) contrast(1.05)}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+.contact{text-align:center;padding:150px 0 120px;border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(46px,9vw,140px);margin:22px 0 30px}
+.contact h2 span{-webkit-text-stroke:2px var(--acid);color:transparent}
+.contact p{color:var(--muted);margin-bottom:36px}
+.contact .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.mcta{display:none}
+@media(max-width:900px){.mcta{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;transform:translateY(130%);transition:transform .35s}.mcta.on{transform:none}.mcta .btn{width:100%;justify-content:center;box-shadow:0 14px 34px rgba(0,0,0,.5)}}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.nr{display:flex;align-items:center;gap:14px}
+.lang{display:flex;gap:2px}
+.lang button{background:none;border:0;color:var(--muted);padding:8px 6px;cursor:pointer;font:700 11px/1 var(--sans);letter-spacing:.08em;transition:color .2s}
+.lang button:hover{color:var(--ink)}.lang button.on{color:var(--acid)}
+@media(max-width:480px){.nr{gap:6px}.lang button{padding:8px 4px}#hdr .btn{padding:12px 14px;font-size:11px;letter-spacing:.06em}.logo{font-size:17px}}
+html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3,html[lang=ka] .btn,html[lang=ka] .menu,html[lang=ka] .tag,html[lang=ka] .mq span,html[lang=ka] .quote,html[lang=ka] .stamp{text-transform:none;letter-spacing:0}
+html[lang=ka] h2{font-size:clamp(32px,5.2vw,76px);line-height:1.1;overflow-wrap:anywhere}
+html[lang=ka] .hero h1{font-size:clamp(64px,12vw,180px)}
+html[lang=ka] .contact h2{font-size:clamp(36px,7vw,110px)}
+html[lang=ka] .door h3{font-size:clamp(18px,2vw,28px);line-height:1.15}
+@media(max-width:900px){html[lang=ka] .hero h1{font-size:13vw}}
+</style>
+<link rel="canonical" href="https://indrad3v4.github.io/yahor-brand/">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://indrad3v4.github.io/yahor-brand/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://indrad3v4.github.io/yahor-brand/#yagor","name":"Ягор","alternateName":["Yagor","YaHoar","YesMan","PhantomDancer"],"jobTitle":"Стилист, массажист, тренер, DJ","address":{"@type":"PostalAddress","streetAddress":"улица Будапешти 5a","addressLocality":"Тбилиси","addressRegion":"Сабуртало","addressCountry":"GE"},"sameAs":["https://instagram.com/kaawiseman","https://on.soundcloud.com/BifxTMQCtGibc7fN6"]},
+{"@type":"LocalBusiness","@id":"https://indrad3v4.github.io/yahor-brand/#place","name":"Ягор · стрижки, массаж, тренировки, DJ","address":{"@type":"PostalAddress","streetAddress":"улица Будапешти 5a","addressLocality":"Тбилиси","addressCountry":"GE"},"priceRange":"10–80 GEL","makesOffer":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Мужская стрижка"},"price":"50","priceCurrency":"GEL"},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Борода"},"price":"40","priceCurrency":"GEL"},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Классический массаж"},"price":"80","priceCurrency":"GEL"}]}
+]}
+</script>
+<style>
+.aliases{color:var(--muted);font-size:14px;margin-top:10px}
+.faq{padding:clamp(48px,7vw,96px) clamp(18px,5vw,64px);max-width:1100px;margin:0 auto;border-top:1px solid var(--line)}
+.faq h2{margin-bottom:22px}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acid);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:10px;line-height:1.6;max-width:62ch}
+.faq summary:focus-visible{outline:2px solid var(--acid);outline-offset:4px}
 </style>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#top">ЯГ<span>·</span>YAHOR</a>
-    <nav>
-      <a href="#weeks">Три недели</a>
-      <a href="#method">Как я работаю</a>
-      <a href="#works">Работы</a>
-      <a href="#services">Услуги</a>
-      <a href="#reviews">Отзывы</a>
-      <a href="#contact">Контакты</a>
-    </nav>
-    <a class="cta" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться</a>
-  </div>
-</header>
+<header id="hdr"><div class="wrap"><nav>
+  <a class="logo" href="#top">YAGOR<i>.</i></a>
+  <div class="menu"><a href="#cut">Стрижки</a><a href="#massage">Массаж</a><a href="#train">Тренировки</a><a href="#dj">DJ</a></div>
+  <div class="nr"><div class="lang"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="ka">ქარ</button></div>
+  <a class="btn acid" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться</a></div>
+</nav></div></header>
 
-<main id="top">
-<section class="hero wrap" style="border-top:0">
-  <div class="eyebrow">Сабуртало · Тбилиси · 7 лет в профессии</div>
-  <h1>Стрижка, которой<br>хватает на <em>три недели</em></h1>
-  <p class="lead">Не «свежая голова» на выходе, а форма, которая держится, пока не отрастёт. Стрижка, борода, массаж головы — и музыка, если хотите остаться.</p>
-  <div class="actions">
-    <a class="cta" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться онлайн</a>
-    <a class="ghost" href="https://ig.me/m/kaawiseman" target="_blank" rel="noopener">Написать в Instagram</a>
+<section class="hero" id="top">
+  <div class="txt">
+    <span class="tag">Тбилиси · Stylist · Massage · Trainer · DJ</span>
+    <h1>Ягор<span>Yagor</span></h1>
+    <div class="roles"><a href="#cut">Стрижки</a><a href="#massage">Массаж</a><a href="#train">Тренировки</a><a href="#dj">DJ YaHoar</a></div>
+    <p>Стрижки, массаж, тренировки и музыка. Сначала разговор — потом ножницы, руки или вертушки.</p>
+    <a class="btn acid" href="https://ig.me/m/kaawiseman" target="_blank" rel="noopener">Написать Ягору <span class="ar">→</span></a>
   </div>
-  <div class="facts">
-    <div><b>3 недели</b><small>держится форма</small></div>
-    <div><b>60–70 мин</b><small>одна стрижка</small></div>
-    <div><b>от 50 лари</b><small>мужская стрижка</small></div>
-    <div><b>7 лет</b><small>в профессии</small></div>
-  </div>
-  <figure class="hero-media">
-    <img src="img/hero.jpg" alt="Ягор за работой в кресле барбера" width="1200" height="750">
-    <figcaption>Сабуртало, ул. Будапешти 5а</figcaption>
-  </figure>
+  <div class="ph"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/face.jpg" alt="Ягор"></div>
+  <div class="stamp">YesMan · PhantomDancer<br>DJ YaHoar · The Snake King</div>
 </section>
 
-<section id="weeks">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Затылок видно<br>только <span class="lime">через три недели</span></h2>
-      <p>В кресле вы смотрите в зеркало спереди. Всё, что происходит сзади, вы увидите только когда начнёт отрастать — и исправлять будет уже дорого. Поэтому я показываю работу не в день стрижки.</p>
+<div class="mq" aria-hidden="true"><div class="t">
+  <span>Стрижки</span><b>✦</b><span>Массаж</span><b>✦</b><span>Тренировки</span><b>✦</b><span>DJ YaHoar</span><b>✦</b><span>Тбилиси</span><b>✦</b>
+  <span>Стрижки</span><b>✦</b><span>Массаж</span><b>✦</b><span>Тренировки</span><b>✦</b><span>DJ YaHoar</span><b>✦</b><span>Тбилиси</span><b>✦</b>
+</div></div>
+
+<div class="doors">
+  <a class="door" href="#cut"><img src="img/cut1.jpg" alt=""><div class="in"><span class="n">01</span><div><h3>Стрижки</h3><small>Фейды, классика, текстура и длина</small></div></div><span class="go">↓</span></a>
+  <a class="door" href="#massage"><img src="img/massage.jpg" alt=""><div class="in"><span class="n">02</span><div><h3>Массаж</h3><small>Снять напряжение и вернуть телу лёгкость</small></div></div><span class="go">↓</span></a>
+  <a class="door" href="#train"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/dance.jpg" alt=""><div class="in"><span class="n">03</span><div><h3>Трени&shy;ровки</h3><small>Сила, гибкость и контроль тела</small></div></div><span class="go">↓</span></a>
+  <a class="door" href="#dj"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/djred.jpg" alt=""><div class="in"><span class="n">04</span><div><h3>DJ</h3><small>Сеты для вечеринок и мероприятий</small></div></div><span class="go">↓</span></a>
+</div>
+
+<section class="blk" id="cut"><div class="wrap">
+  <div class="hd rv"><span class="num">01</span><div><span class="tag">Haircuts in Tbilisi</span><h2>Стрижки</h2><p>Мужские стрижки с характером: чистые фейды, классика с пробором, текстура и удлинённые формы, которые не надо укладывать по полчаса.</p></div></div>
+  <div class="cuts">
+    <figure class="rv"><img src="img/cut1.jpg" alt="Фейд с пробором" loading="lazy"></figure>
+    <figure class="rv"><img src="img/cut2.jpg" alt="Классическая стрижка" loading="lazy"></figure>
+    <figure class="rv"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/cut4.jpg" alt="Текстурная стрижка" loading="lazy"></figure>
+    <figure class="rv"><img src="img/hair.jpg" alt="Длинные волосы" loading="lazy"></figure>
+    <figure class="w rv"><img src="img/cut3.jpg" alt="Стрижки" loading="lazy"></figure>
+  </div>
+  <div class="split">
+    <div class="rv">
+      <p class="lead">Сначала разговор — потом ножницы. Форма под ваши волосы, рост и стиль, <em>а не «как у всех»</em>.</p>
+      <ul class="pts"><li>Консультация перед каждой стрижкой</li><li>Фейды, классика, кроп, маллет, длина</li><li>Покажу, как укладывать за пару минут</li></ul>
     </div>
-    <div class="weeks">
-      <div>
-        <div class="week-pair">
-          <div class="frame"><img src="img/cut1.jpg" alt="Стрижка в день работы" width="600" height="800"><div class="cap">День стрижки</div></div>
-          <div class="slot">Кадр через 3 недели<br>— ждёт съёмки</div>
-        </div>
-        <p class="note">Пара кадров «сразу / через три недели» — на одной голове, при одном свете. Пока снята только первая половина пары: вторую делаем на съёмке.</p>
+    <div class="rv">
+      <div class="price">
+        <div><b>Мужская стрижка<small>консультация + укладка · 1 ч 10 мин</small></b><span>от 50 ₾</span></div>
+        <div><b>Женская стрижка<small>1 ч 30 мин</small></b><span>80 ₾</span></div>
+        <div><b>Детская стрижка<small>1 ч</small></b><span>от 50 ₾</span></div>
+        <div><b>Борода<small>40 мин</small></b><span>40 ₾</span></div>
+        <div><b>Воск, 1 зона<small>10 мин</small></b><span>10 ₾</span></div>
       </div>
-      <div>
-        <p style="margin-bottom:18px">Мужская стрижка не про картинку в зеркале. Она про то, как вы живёте следующие три недели: встали, провели рукой, вышли. Если через неделю форма рассыпалась — это была не стрижка, а фотосессия.</p>
-        <p class="muted">Здесь будет по одной паре на каждый тип волос: жёсткий, тонкий, вьющийся — чтобы вы могли сравнить со своей головой, а не с чужой.</p>
+            <a class="btn acid" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться на стрижку <span class="ar">→</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="blk" id="massage"><div class="wrap">
+  <div class="hd rv"><span class="num">02</span><div><span class="tag">Massage</span><h2>Массаж</h2><p>Тело копит всё: стресс, сидячую работу, тренировки, бессонные ночи за пультом. Массаж — чтобы это отпустить.</p></div></div>
+  <div class="split rev">
+    <div class="pic rv"><img src="img/massage.jpg" alt="Массаж" loading="lazy"><span class="cap">Massage · Tbilisi</span></div>
+    <div class="rv">
+      <p class="lead">Подберём формат под задачу: <em>расслабиться</em>, восстановиться после нагрузки или снять зажимы в спине и шее.</p>
+      <ul class="pts"><li>Расслабляющий массаж</li><li>Восстановление после тренировок</li><li>Работа со спиной, шеей и плечами</li></ul>
+      <div class="price">
+        <div><b>Классический массаж<small>1 ч</small></b><span>80 ₾</span></div>
+        <div><b>Расслабляющий массаж лица<small>30 мин</small></b><span>40 ₾</span></div>
       </div>
+            <a class="btn acid" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться на массаж <span class="ar">→</span></a>
     </div>
   </div>
-</section>
+</div></section>
 
-<section id="familiar">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Если тебе знакомо</h2>
-      <p>Четыре вещи, которые я слышу чаще всего — до того, как человек садится в кресло.</p>
-    </div>
-    <div class="pains">
-      <div class="pain"><b>«Объясняю каждый раз заново»</b><p>Новый мастер — новый рассказ про виски, затылок и «только не машинкой». В итоге всё равно не то.</p></div>
-      <div class="pain"><b>«Через неделю уже не то»</b><p>В салоне было хорошо. Дома помыл — и форма ушла. Оказалось, её держал стайлинг, а не стрижка.</p></div>
-      <div class="pain"><b>«Не хочу сидеть час в тишине»</b><p>Молчание в кресле — отдельная работа. Хочется либо поговорить, либо чтобы не лезли.</p></div>
-      <div class="pain"><b>«Не знаю, что просить»</b><p>Хочется «как-нибудь получше», но фотографии в телефоне все чужие. Проще сказать «как обычно» — только обычно у кого?</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="method">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Как я работаю</h2>
-      <p>Три шага, которые не меняются от клиента к клиенту. Они и есть метод.</p>
-    </div>
-    <div class="method">
-      <div class="step"><i>01</i><h3>Разговор до ножниц</h3><p>Пять минут: как вы укладываете волосы утром, сколько готовы тратить времени, где работаете. Стрижка строится под это, а не под референс.</p></div>
-      <div class="step"><i>02</i><h3>Форма под рост волос</h3><p>Смотрю направление роста, жёсткость, вихры. Отсюда — где снимать короче, а где оставить вес, чтобы форма не рассыпалась через неделю.</p></div>
-      <div class="step"><i>03</i><h3>Укладка, которую повторите</h3><p>Показываю, как это собрать дома за две минуты и каким средством. Если для укладки нужен другой человек — это не моя стрижка.</p></div>
-    </div>
-    <div class="phi">
-      <div class="val">φ = 1,618</div>
-      <p>Золотое сечение — не украшение, а способ проверки: линия виска, линия челюсти, объём сверху. Когда пропорции сходятся, стрижка читается как «своя» даже на человеке, который её не выбирал.</p>
-    </div>
-  </div>
-</section>
-
-<section id="works">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Работы</h2>
-      <p>Без ретуши и без стоковых моделей. Все — мои клиенты, все — Тбилиси.</p>
-    </div>
-    <div class="works">
-      <figure><img src="img/cut1.jpg" alt="Мужская стрижка ножницами" width="600" height="750" loading="lazy"><figcaption>Стрижка ножницами</figcaption></figure>
-      <figure><img src="img/cut2.jpg" alt="Классическая мужская стрижка" width="600" height="750" loading="lazy"><figcaption>Классика</figcaption></figure>
-      <figure><img src="img/cut3.jpg" alt="Затылок через две недели после стрижки" width="600" height="750" loading="lazy"><figcaption>Затылок, 14 дней</figcaption></figure>
-      <figure><img src="img/hair.jpg" alt="Стрижка на длинных волосах" width="600" height="750" loading="lazy"><figcaption>Длина, текстура</figcaption></figure>
-      <figure><img src="img/massage.jpg" alt="Массаж головы" width="600" height="750" loading="lazy"><figcaption>Массаж головы</figcaption></figure>
-      <figure><img src="img/hero.jpg" alt="Ягор за работой" width="600" height="750" loading="lazy"><figcaption>Кресло, Сабуртало</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Услуги и цены</h2>
-      <p>Цены в лари, оплата на месте. Точную сумму скажу до начала — сюрпризов в конце не будет.</p>
-    </div>
-    <div class="services">
-      <div class="svc"><h3>Мужская стрижка</h3><span class="dur">60–70 минут</span><p>Ножницы или машинка, мытьё, укладка и объяснение, как повторить дома.</p><span class="price">от 50 лари</span></div>
-      <div class="svc"><h3>Борода</h3><span class="dur">30 минут</span><p>Контур, длина, горячее полотенце. Отдельно или вместе со стрижкой.</p><span class="price">40 лари</span></div>
-      <div class="svc"><h3>Массаж головы</h3><span class="dur">40 минут</span><p>Снимает зажим в шее и голове. Хорошо после стрижки и после рабочей недели.</p><span class="price">80 лари</span></div>
-      <div class="svc"><h3>Тренировки и DJ</h3><span class="dur">по договорённости</span><p>Персональные тренировки и сеты на мероприятиях. Формат и цену обсуждаем лично.</p><span class="price">по запросу</span></div>
-    </div>
-    <p class="note" style="margin-top:18px">Комплекс «стрижка + борода» — 80 лари. Цены подтверждает мастер при записи.</p>
-  </div>
-</section>
-
-<section id="reviews">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Отзывы</h2>
-      <p>Здесь будут настоящие скриншоты из Dikidi и WhatsApp. Образцы не ставлю — их нельзя проверить.</p>
-    </div>
-    <div class="rev">
-      <div class="slot">Место под скриншот<br>Dikidi</div>
-      <div class="slot">Место под скриншот<br>WhatsApp</div>
-      <div class="slot">Место под скриншот<br>Instagram</div>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head"><h2>Контакты</h2></div>
-    <div class="contact">
-      <div>
-        <div class="addr">ул. Будапешти 5а<br>Сабуртало, Тбилиси</div>
-        <p class="muted">Вход и этаж уточняются — укажу здесь после подтверждения.</p>
-        <dl>
-          <dt>Запись</dt><dd><a href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Dikidi — онлайн-запись</a></dd>
-          <dt>Instagram</dt><dd><a href="https://instagram.com/kaawiseman" target="_blank" rel="noopener">@kaawiseman</a></dd>
-          <dt>Музыка</dt><dd><a href="https://on.soundcloud.com/BifxTMQCtGibc7fN6" target="_blank" rel="noopener">SoundCloud</a></dd>
-          <dt>Маршрут</dt><dd><a href="https://maps.app.goo.gl/WCsj21eoD2ToBZJe9" target="_blank" rel="noopener">Открыть в Google Maps</a></dd>
-        </dl>
-        <a class="cta" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться онлайн</a>
+<section class="blk" id="train"><div class="wrap">
+  <div class="hd rv"><span class="num">03</span><div><span class="tag">Personal training</span><h2>Трени&shy;ровки</h2><p>Персональные тренировки от человека, который сам живёт в движении — танцовщик PhantomDancer знает, на что способно тело.</p></div></div>
+  <div class="split">
+    <div class="pic rv"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/dance.jpg" alt="Движение" loading="lazy" style="object-position:50% 30%"><span class="cap">PhantomDancer</span></div>
+    <div class="rv">
+      <p class="lead">Не «качалка ради качалки»: <em>сила, гибкость, координация</em> и контроль тела — программа под вашу цель.</p>
+      <ul class="pts"><li>Персональная программа под цель</li><li>Сила, мобильность и выносливость</li><li>Техника движения и осанка</li></ul>
+      <div class="price">
+        <div><b>Разовая тренировка</b><span>по запросу</span></div>
+        <div><b>Абонемент</b><span>по запросу</span></div>
       </div>
-      <div class="map">
-        <iframe title="Карта: ул. Будапешти 5а, Тбилиси" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=44.7572%2C41.7266%2C44.7672%2C41.7321&amp;layer=mapnik&amp;marker=41.72934%2C44.76222"></iframe>
+      <p class="note"></p>
+      <a class="btn acid" href="https://ig.me/m/kaawiseman" target="_blank" rel="noopener">Записаться на тренировку <span class="ar">→</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="dj" id="dj"><div class="wrap">
+  <div class="hd rv"><span class="num">04</span><div><span class="tag">DJ YaHoar · Studio 69</span><h2>DJ <em>YaHoar</em></h2></div></div>
+  <div class="djgrid">
+    <div class="rv">
+      <p class="lead">Сеты для вечеринок, клубов и частных событий. Атмосфера, после которой гости спрашивают, <em style="color:var(--vio)">кто играл</em>.</p>
+      <div class="eq" aria-hidden="true"><i style="animation-delay:-.1s"></i><i style="animation-delay:-.5s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.4s"></i><i style="animation-delay:-.9s"></i><i style="animation-delay:-.15s"></i><i style="animation-delay:-.7s"></i><i style="animation-delay:-.35s"></i><i style="animation-delay:-.55s"></i></div>
+      <ul class="pts"><li>Вечеринки и клубы</li><li>Частные мероприятия и дни рождения</li><li>Studio 69 — творческое комьюнити</li></ul>
+      <div class="cta">
+        <a class="btn vio" href="https://ig.me/m/kaawiseman" target="_blank" rel="noopener">Заказать на мероприятие <span class="ar">→</span></a>
+        <a class="btn" href="https://on.soundcloud.com/BifxTMQCtGibc7fN6" target="_blank" rel="noopener">Слушать на SoundCloud</a>
       </div>
     </div>
+    <div class="djpics rv"><img src="img/studio.jpg" alt="Studio 69" loading="lazy"><img src="https://sites.194-67-124-48.sslip.io/yagor/img/djsun.jpg" alt="DJ YaHoar" loading="lazy"></div>
   </div>
+</div></section>
+
+<section class="blk"><div class="wrap about">
+  <img class="rv" src="img/hero.jpg" alt="Ягор" loading="lazy">
+  <div class="rv">
+    <span class="tag">Кто я</span>
+    <p class="quote">I don’t have no time for <em>no monkey business</em></p>
+    <p>Стилист, массажист, тренер, танцовщик и диджей. Всё, что я делаю, — про одно: чтобы вы вышли от меня лучше, чем пришли. Выглядели, чувствовали себя и звучали.</p><p class="aliases">Одно имя в жизни, три на сцене: YaHoar, YesMan, PhantomDancer.</p>
+  </div>
+</div></section>
+
+<section id="faq" class="faq">
+ <h2>Частые вопросы</h2>
+ <details><summary>Как записаться?</summary><p>Стрижка и массаж — онлайн в Dikidi, кнопка в каждом разделе. Тренировки и DJ — личным сообщением в Instagram, отвечаю сам.</p></details>
+ <details><summary>Что входит в мужскую стрижку?</summary><p>Консультация, стрижка, мытьё и укладка. Час десять минут. От 50 ₾.</p></details>
+ <details><summary>Сколько ждать свободное время?</summary><p>Смотрю расписание в Dikidi — там видны ближайшие окна. Если нужно срочно, напишите в Instagram.</p></details>
+ <details><summary>Где вы находитесь?</summary><p>Сабуртало, улица Будапешти 5a, Тбилиси. Ссылка на карту — в контактах.</p></details>
+ <details><summary>Стрижёте детей?</summary><p>Да, детская стрижка — от 50 ₾, около часа.</p></details>
+ <details><summary>Делаете бороду и воск?</summary><p>Борода — 40 ₾, сорок минут. Воск, одна зона — 10 ₾.</p></details>
 </section>
-</main>
+<section class="contact" id="contact"><div class="wrap">
+  <span class="tag">Тбилиси · Сабуртало</span>
+  <h2>Давай <span>к делу</span></h2>
+  <p>Сабуртало, ул. Будапешти 5a. Онлайн-запись — в Dikidi, вопросы — в Instagram. Отвечаю сам.</p>
+  <div class="cta">
+    <a class="btn acid" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Онлайн-запись <span class="ar">→</span></a>
+    <a class="btn" href="https://maps.app.goo.gl/WCsj21eoD2ToBZJe9" target="_blank" rel="noopener">Как добраться</a>
+    <a class="btn" href="https://ig.me/m/kaawiseman" target="_blank" rel="noopener">Написать в Instagram</a>
+    <a class="btn" href="https://instagram.com/kaawiseman" target="_blank" rel="noopener">@kaawiseman</a>
+  </div>
+</div></section>
 
-<footer class="wrap">
-  <span>Ягор · барбер в Тбилиси</span>
-  <span>Сабуртало, ул. Будапешти 5а</span>
-  <span>2026</span>
-</footer>
+<footer><div class="wrap"><span>© Ягор · YesMan · DJ YaHoar · Tbilisi</span><span>Тбилиси · Сабуртало · по записи</span></div></footer>
 
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HairSalon","name":"Yahor — барбер в Тбилиси","image":"img/hero.jpg","address":{"@type":"PostalAddress","streetAddress":"ул. Будапешти 5а","addressLocality":"Тбилиси","addressRegion":"Сабуртало","addressCountry":"GE"},"geo":{"@type":"GeoCoordinates","latitude":41.72934,"longitude":44.76222},"priceRange":"50–80 GEL","sameAs":["https://instagram.com/kaawiseman"]}
+<div class="mcta" id="mcta"><a class="btn acid" href="https://dikidi.ru/2214788" target="_blank" rel="noopener">Записаться <span class="ar">→</span></a></div>
+
+<script>
+const hdr=document.getElementById('hdr'),mc=document.getElementById('mcta');
+const onS=()=>{hdr.classList.toggle('solid',scrollY>40);mc.classList.toggle('on',scrollY>innerHeight*.7&&scrollY<document.body.scrollHeight-innerHeight*1.5)};
+addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const AR=' <span class="ar">→</span>';
+const T={
+'Стрижки':['Haircuts','თმის შეჭრა'],
+'Массаж':['Massage','მასაჟი'],
+'Тренировки':['Training','ვარჯიში'],
+'Записаться':['Book','ჩაწერა'],
+['Записаться'+AR]:['Book'+AR,'ჩაწერა'+AR],
+'Тбилиси':['Tbilisi','თბილისი'],
+'Тбилиси · Stylist · Massage · Trainer · DJ':['Tbilisi · Stylist · Massage · Trainer · DJ','თბილისი · Stylist · Massage · Trainer · DJ'],
+'Ягор<span>Yagor</span>':['Yagor<span>Yagor</span>','იაგორ<span>Yagor</span>'],
+'✂ Стрижки':['✂ Haircuts','✂ თმის შეჭრა'],
+'✋ Массаж':['✋ Massage','✋ მასაჟი'],
+'⚡ Тренировки':['⚡ Training','⚡ ვარჯიში'],
+'Один человек — четыре способа почувствовать себя лучше: выглядеть, восстановиться, стать сильнее и потанцевать.':['One person — four ways to feel better: look good, recover, get stronger and dance.','ერთი ადამიანი — ოთხი გზა, რომ უკეთ იგრძნო თავი: კარგად გამოიყურებოდე, აღდგე, გაძლიერდე და იცეკვო.'],
+['Написать Ягору'+AR]:['Message Yagor'+AR,'მისწერე იაგორს'+AR],
+'Фейды, классика, текстура и длина':['Fades, classics, texture and length','ფეიდები, კლასიკა, ტექსტურა და სიგრძე'],
+'Снять напряжение и вернуть телу лёгкость':['Release tension, feel light again','მოხსენი დაძაბულობა, დაუბრუნე სხეულს სიმსუბუქე'],
+'Сила, гибкость и контроль тела':['Strength, flexibility and body control','ძალა, მოქნილობა და სხეულის კონტროლი'],
+'Сеты для вечеринок и мероприятий':['Sets for parties and events','სეტები წვეულებებისა და ღონისძიებებისთვის'],
+'Мужские стрижки с характером: чистые фейды, классика с пробором, текстура и удлинённые формы, которые не надо укладывать по полчаса.':['Men’s haircuts with character: clean fades, classic side parts, texture and longer shapes you don’t have to style for half an hour.','მამაკაცის თმის შეჭრა ხასიათით: სუფთა ფეიდები, კლასიკა გვერდითი გაყოფით, ტექსტურა და წაგრძელებული ფორმები, რომლებსაც ნახევარი საათი დავარცხნა არ სჭირდება.'],
+'Сначала разговор — потом ножницы. Форма под ваши волосы, рост и стиль, <em>а не «как у всех»</em>.':['First we talk — then the scissors. A shape that fits your hair, face and style, <em>not “like everyone else”</em>.','ჯერ საუბარი — მერე მაკრატელი. ფორმა თქვენს თმას, სახესა და სტილს მოერგება, <em>და არა «როგორც ყველას»</em>.'],
+'Консультация перед каждой стрижкой':['Consultation before every cut','კონსულტაცია ყოველი შეჭრის წინ'],
+'Фейды, классика, кроп, маллет, длина':['Fades, classics, crop, mullet, length','ფეიდი, კლასიკა, კროპი, მალეტი, სიგრძე'],
+'Покажу, как укладывать за пару минут':['I’ll show you how to style it in two minutes','გაჩვენებთ, როგორ დაივარცხნოთ ორ წუთში'],
+'Мужская стрижка<small>консультация + укладка</small>':['Men’s haircut<small>consultation + styling</small>','მამაკაცის თმის შეჭრა<small>კონსულტაცია + დავარცხნა</small>'],
+'Мужская стрижка<small>консультация + укладка · 1 ч 10 мин</small>':['Men’s haircut<small>consultation + styling · 1 h 10 min</small>','მამაკაცის შეჭრა<small>კონსულტაცია + დავარცხნა · 1 სთ 10 წთ</small>'],
+'Женская стрижка<small>1 ч 30 мин</small>':['Women’s haircut<small>1 h 30 min</small>','ქალის შეჭრა<small>1 სთ 30 წთ</small>'],
+'Детская стрижка<small>1 ч</small>':['Kids’ haircut<small>1 h</small>','ბავშვის შეჭრა<small>1 სთ</small>'],
+'Борода<small>40 мин</small>':['Beard trim<small>40 min</small>','წვერი<small>40 წთ</small>'],
+'Воск, 1 зона<small>10 мин</small>':['Wax, 1 zone<small>10 min</small>','ცვილი, 1 ზონა<small>10 წთ</small>'],
+'Классический массаж<small>1 ч</small>':['Classic massage<small>1 h</small>','კლასიკური მასაჟი<small>1 სთ</small>'],
+'Расслабляющий массаж лица<small>30 мин</small>':['Relax face massage<small>30 min</small>','სახის რელაქს-მასაჟი<small>30 წთ</small>'],
+'от 50 ₾':['from 50 ₾','50 ₾-დან'],
+'Тбилиси · Сабуртало':['Tbilisi · Saburtalo','თბილისი · საბურთალო'],
+'Сабуртало, ул. Будапешти 5a. Онлайн-запись — в Dikidi, вопросы — в Instagram. Отвечаю сам.':['Saburtalo, 5a Budapeshti St. Book online via Dikidi, questions on Instagram. I answer myself.','საბურთალო, ბუდაპეშტის ქ. 5a. ონლაინ ჩაწერა — Dikidi-ში, კითხვები — Instagram-ში. ვპასუხობ თავად.'],
+['Онлайн-запись'+AR]:['Book online'+AR,'ონლაინ ჩაწერა'+AR],
+'Как добраться':['Directions','როგორ მოვიდეთ'],
+'Написать в Instagram':['Message on Instagram','მომწერე Instagram-ში'],
+'Удлинённые формы / длинные волосы':['Longer styles / long hair','წაგრძელებული ფორმები / გრძელი თმა'],
+'Стрижка + борода':['Haircut + beard','შეჭრა + წვერი'],
+'* цены впишем ваши':['* prices coming soon','* ფასები მალე დაემატება'],
+'* виды массажа и цены уточним':['* massage types and prices coming soon','* მასაჟის სახეები და ფასები მალე დაემატება'],
+'':['* formats and prices coming soon','* ფორმატები და ფასები მალე დაემატება'],
+['Записаться на стрижку'+AR]:['Book a haircut'+AR,'ჩაეწერე შეჭრაზე'+AR],
+['Записаться на массаж'+AR]:['Book a massage'+AR,'ჩაეწერე მასაჟზე'+AR],
+['Записаться на тренировку'+AR]:['Book a session'+AR,'ჩაეწერე ვარჯიშზე'+AR],
+'Тело копит всё: стресс, сидячую работу, тренировки, бессонные ночи за пультом. Массаж — чтобы это отпустить.':['Your body stores it all: stress, desk work, workouts, sleepless nights behind the decks. Massage is how you let it go.','სხეული ყველაფერს აგროვებს: სტრესს, მჯდომარე სამუშაოს, ვარჯიშს, უძილო ღამეებს პულტთან. მასაჟი — რომ ეს ყველაფერი გაუშვა.'],
+'Подберём формат под задачу: <em>расслабиться</em>, восстановиться после нагрузки или снять зажимы в спине и шее.':['We’ll pick the format for your goal: <em>relax</em>, recover after training or release tightness in your back and neck.','შევარჩევთ ფორმატს თქვენი მიზნისთვის: <em>დამშვიდება</em>, აღდგენა დატვირთვის შემდეგ ან ზურგისა და კისრის დაჭიმულობის მოხსნა.'],
+'Расслабляющий массаж':['Relaxing massage','რელაქსაციური მასაჟი'],
+'Восстановление после тренировок':['Post-workout recovery','აღდგენა ვარჯიშის შემდეგ'],
+'Работа со спиной, шеей и плечами':['Back, neck and shoulders','ზურგი, კისერი და მხრები'],
+'Сеанс 60 минут':['60-minute session','სეანსი 60 წუთი'],
+'Сеанс 90 минут':['90-minute session','სეანსი 90 წუთი'],
+'Персональные тренировки от человека, который сам живёт в движении — танцовщик PhantomDancer знает, на что способно тело.':['Personal training from someone who lives in motion — dancer PhantomDancer knows what the body can do.','პერსონალური ვარჯიში ადამიანისგან, რომელიც თავად მოძრაობაში ცხოვრობს — მოცეკვავე PhantomDancer-მა იცის, რა შეუძლია სხეულს.'],
+'Не «качалка ради качалки»: <em>сила, гибкость, координация</em> и контроль тела — программа под вашу цель.':['Not lifting for the sake of lifting: <em>strength, flexibility, coordination</em> and body control — a program built for your goal.','არა უბრალოდ «სავარჯიშო დარბაზი»: <em>ძალა, მოქნილობა, კოორდინაცია</em> და სხეულის კონტროლი — პროგრამა თქვენი მიზნისთვის.'],
+'Персональная программа под цель':['A personal program for your goal','პერსონალური პროგრამა თქვენი მიზნისთვის'],
+'Сила, мобильность и выносливость':['Strength, mobility and endurance','ძალა, მობილურობა და გამძლეობა'],
+'Техника движения и осанка':['Movement technique and posture','მოძრაობის ტექნიკა და პოზა'],
+'Разовая тренировка':['Single session','ერთჯერადი ვარჯიში'],
+'Абонемент':['Membership','აბონემენტი'],
+'Сеты для вечеринок, клубов и частных событий. Атмосфера, после которой гости спрашивают, <em style="color:var(--vio)">кто играл</em>.':['Sets for parties, clubs and private events. The kind of vibe that makes guests ask <em style="color:var(--vio)">who was playing</em>.','სეტები წვეულებებისთვის, კლუბებისა და კერძო ღონისძიებებისთვის. ატმოსფერო, რის შემდეგაც სტუმრები კითხულობენ, <em style="color:var(--vio)">ვინ უკრავდა</em>.'],
+'Вечеринки и клубы':['Parties and clubs','წვეულებები და კლუბები'],
+'Частные мероприятия и дни рождения':['Private events and birthdays','კერძო ღონისძიებები და დაბადების დღეები'],
+'Studio 69 — творческое комьюнити':['Studio 69 — a creative community','Studio 69 — შემოქმედებითი საზოგადოება'],
+['Заказать на мероприятие'+AR]:['Book for an event'+AR,'შეუკვეთე ღონისძიებაზე'+AR],
+'Слушать на SoundCloud':['Listen on SoundCloud','მოუსმინე SoundCloud-ზე'],
+'Кто я':['About me','ჩემ შესახებ'],
+'Стилист, массажист, тренер, танцовщик и диджей. Всё, что я делаю, — про одно: чтобы вы вышли от меня лучше, чем пришли. Выглядели, чувствовали себя и звучали.':['Stylist, massage therapist, trainer, dancer and DJ. Everything I do is about one thing: you leave better than you came. Look better, feel better, sound better.','სტილისტი, მასაჟისტი, მწვრთნელი, მოცეკვავე და დიჯეი. ყველაფერი, რასაც ვაკეთებ, ერთზეა: რომ ჩემგან უკეთესი წახვიდეთ, ვიდრე მოხვედით.'],
+'Давай <span>к делу</span>':['Let’s <span>get to it</span>','მოდი <span>საქმეზე</span>'],
+'Запись и вопросы — в Instagram. Отвечаю сам.':['Bookings and questions — on Instagram. I answer myself.','ჩაწერა და კითხვები — Instagram-ში. ვპასუხობ თავად.'],
+['Написать в Instagram'+AR]:['Message on Instagram'+AR,'მომწერე Instagram-ში'+AR],
+'© Ягор · YesMan · DJ YaHoar · Tbilisi':['© Yagor · YesMan · DJ YaHoar · Tbilisi','© იაგორ · YesMan · DJ YaHoar · Tbilisi'],
+'Тбилиси · Сабуртало · по записи':['Draft — texts and prices coming soon','სამუშაო ვერსია — ტექსტები და ფასები დაზუსტდება']
+};
+const TITLE={ru:document.title,en:'Yagor — haircuts, massage, training, DJ · Tbilisi',ka:'იაგორ — თმის შეჭრა, მასაჟი, ვარჯიში, DJ · თბილისი'};
+const N=x=>x.replace(/­/g,'').replace(/&shy;/g,'').replace(/\s+/g,' ').trim();
+const TN={};for(const k in T)TN[N(k)]=T[k];
+function setLang(l){
+  if(!['ru','en','ka'].includes(l))l='ru';
+  document.documentElement.lang=l;document.title=TITLE[l];
+  document.querySelectorAll('a,h1,h2,h3,p,li,small,b,span,footer span,summary').forEach(el=>{
+    const ru=el.dataset.ru||N(el.innerHTML);const t=TN[ru];if(!t)return;
+    if(!el.dataset.ru){el.dataset.ru=ru;el.dataset.raw=el.innerHTML}
+    el.innerHTML=l==='ru'?el.dataset.raw:t[l==='en'?0:1];
+  });
+  document.querySelectorAll('img').forEach(i=>{if(i.dataset.alt===undefined)i.dataset.alt=i.alt;i.alt=l==='ru'?i.dataset.alt:(i.dataset.alt?'Yagor — '+TITLE.en.split(' — ')[1]:'')});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+(()=>{let l=new URLSearchParams(location.search).get('lang');
+  if(!l){try{l=localStorage.getItem('lang')}catch(e){}}
+  if(!l){const n=(navigator.language||'').toLowerCase();l=n.startsWith('ka')?'ka':/^(ru|uk|be|kk)/.test(n)?'ru':'en'}
+  setLang(l)})();
 </script>
 <script>
-// подсветка активного раздела в навигации
-const links=[...document.querySelectorAll('nav a')];
-const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
-if('IntersectionObserver' in window){
-  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.style.color='');const a=map.get(e.target.id);if(a)a.style.color='#ecebe6';}})},{rootMargin:'-45% 0px -50% 0px'});
-  document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
-}
+(function(){
+  var add={
+    "Стрижки, массаж, тренировки и музыка. Сначала разговор — потом ножницы, руки или вертушки.":["Haircuts, massage, training and music. A conversation first — then scissors, hands or decks.","თმის შეჭრა, მასაჟი, ვარჯიში და მუსიკა. ჯერ საუბარი — მერე მაკრატელი, ხელები ან პულტი."],
+    "Одно имя в жизни, три на сцене: YaHoar, YesMan, PhantomDancer.":["One name in life, three on stage: YaHoar, YesMan, PhantomDancer.","ერთი სახელი ცხოვრებაში, სამი სცენაზე: YaHoar, YesMan, PhantomDancer."],
+    "по запросу":["on request","მოთხოვნით"],
+    "Тбилиси · Сабуртало · по записи":["Tbilisi · Saburtalo · by appointment","თბილისი · საბურთალო · ჩაწერით"],
+    "Частые вопросы":["Frequently asked","ხშირად დასმული კითხვები"],
+    "Как записаться?":["How do I book?","როგორ ჩავეწერო?"],
+    "Стрижка и массаж — онлайн в Dikidi, кнопка в каждом разделе. Тренировки и DJ — личным сообщением в Instagram, отвечаю сам.":["Haircut and massage — online via Dikidi, the button is in each section. Training and DJ — a direct message on Instagram, I answer myself.","თმის შეჭრა და მასაჟი — ონლაინ Dikidi-ში. ვარჯიში და DJ — პირადი შეტყობინებით Instagram-ში, თვითონ ვპასუხობ."],
+    "Что входит в мужскую стрижку?":["What is included in a men's haircut?","რა შედის მამაკაცის თმის შეჭრაში?"],
+    "Консультация, стрижка, мытьё и укладка. Час десять минут. От 50 ₾.":["Consultation, cut, wash and styling. One hour ten minutes. From 50 GEL.","კონსულტაცია, შეჭრა, დაბანა და დაფორმება. ერთი საათი და ათი წუთი. 50 ₾-დან."],
+    "Сколько ждать свободное время?":["How soon is the next free slot?","როდის არის თავისუფალი დრო?"],
+    "Смотрю расписание в Dikidi — там видны ближайшие окна. Если нужно срочно, напишите в Instagram.":["The Dikidi calendar shows the nearest openings. If it is urgent, message me on Instagram.","უახლოეს თავისუფალ დროს Dikidi-ს კალენდარში ხედავთ. სასწრაფოდ — მოგვწერეთ Instagram-ში."],
+    "Где вы находитесь?":["Where are you located?","სად ხართ?"],
+    "Сабуртало, улица Будапешти 5a, Тбилиси. Ссылка на карту — в контактах.":["Saburtalo, 5a Budapeshti St, Tbilisi. The map link is in contacts.","საბურთალო, ბუდაპეშტის ქ. 5a, თბილისი. რუკის ბმული კონტაქტებშია."],
+    "Стрижёте детей?":["Do you cut children's hair?","ბავშვებს ჭრით?"],
+    "Да, детская стрижка — от 50 ₾, около часа.":["Yes, a kids' haircut is from 50 GEL, about an hour.","დიახ, ბავშვის შეჭრა — 50 ₾-დან, დაახლოებით ერთი საათი."],
+    "Делаете бороду и воск?":["Do you do beards and waxing?","ბარბაზს და ცვილს აკეთებთ?"],
+    "Борода — 40 ₾, сорок минут. Воск, одна зона — 10 ₾.":["Beard — 40 GEL, forty minutes. Wax, one zone — 10 GEL.","წვერი — 40 ₾, ორმოცი წუთი. ცვილი, ერთი ზონა — 10 ₾."]
+  };
+  for(var k in add){ T[k]=add[k]; TN[N(k)]=add[k]; }
+})();
 </script>
 </body>
 </html>
